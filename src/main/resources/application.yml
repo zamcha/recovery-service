@@ -1,9 +1,16 @@
 server:
   port: 8761
-
-
 eureka:
   client:
     enabled: true
     fetch-registry: false
     register-with-eureka: false
+# Actuator configuration
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: always
